@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/json-server/schema.json",
+  "posts": [
+    { "id": "1", "title": "a title", "views": 100 },
+    { "id": "2", "title": "another title", "views": 200 }
+  ],
+  "comments": [
+    { "id": "1", "text": "a comment about post 1", "postId": "1" },
+    { "id": "2", "text": "another comment about post 1", "postId": "1" }
+  ],
+  "profile": {
+    "name": "typicode"
+  },
+  "users":[
+    {"name": "AC", "email": "ac.example.com", "age": 26},
+    {"name": "ST", "email": "st.example.com", "age": 53},
+    {"name": "PQ", "email": "pq.example.com", "age": 23},
+    {"name": "XY", "email": "xy.example.com", "age": 54},
+    {"name": "DC", "email": "dc.example.com", "age": 28}
+  ]
+}
